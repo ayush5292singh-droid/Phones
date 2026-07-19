@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ayush OS Phone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="notch">
+        <span>●</span>
+    </div>
+
+    <div class="status">
+        <span id="time">12:00</span>
+        <span>📶 🔋</span>
+    </div>
+
+
+    <!-- Lock Screen -->
+
+    <div class="lockscreen" id="lock">
+        <h1 id="lockTime">12:00</h1>
+        <p>Swipe to unlock</p>
+        <button onclick="unlock()">🔓</button>
+    </div>
+
+
+    <!-- Home Screen -->
+
+    <div class="home" id="home">
+
+        <h2>Ayush OS</h2>
+
+        <div class="apps">
+
+            <div class="app" onclick="openApp('calculator')">
+                🧮<br>
+                Calculator
+            </div>
+
+            <div class="app" onclick="openApp('notes')">
+                📝<br>
+                Notes
+            </div>
+
+
+            <div class="app" onclick="openApp('music')">
+                🎵<br>
+                Music
+            </div>
+
+
+            <div class="app" onclick="openApp('browser')">
+                🌐<br>
+                Browser
+            </div>
+
+
+            <div class="app" onclick="openApp('settings')">
+                ⚙️<br>
+                Settings
+            </div>
+
+
+            <div class="app">
+                📷<br>
+                Camera
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Calculator App -->
+
+    <div class="appWindow" id="calculator">
+
+        <h2>Calculator</h2>
+
+        <input id="display">
+
+        <div class="buttons">
+
+        <button onclick="add('7')">7</button>
+        <button onclick="add('8')">8</button>
+        <button onclick="add('9')">9</button>
+
+        <button onclick="add('+')">+</button>
+
+        <button onclick="add('4')">4</button>
+        <button onclick="add('5')">5</button>
+        <button onclick="add('6')">6</button>
+
+        <button onclick="add('-')">-</button>
+
+        <button onclick="add('1')">1</button>
+        <button onclick="add('2')">2</button>
+        <button onclick="add('3')">3</button>
+
+        <button onclick="calculate()">=</button>
+
+        </div>
+
+        <button onclick="closeApps()">Home</button>
+
+    </div>
+
+
+
+
+    <!-- Notes App -->
+
+    <div class="appWindow" id="notes">
+
+        <h2>Notes</h2>
+
+        <textarea id="note"></textarea>
+
+        <button onclick="saveNote()">Save</button>
+
+        <button onclick="closeApps()">Home</button>
+
+    </div>
+
+
+
+
+    <!-- Music App -->
+
+    <div class="appWindow" id="music">
+
+        <h2>Music Player</h2>
+
+        <p>🎶 Your Music</p>
+
+        <button onclick="playMusic()">▶ Play</button>
+
+        <button onclick="closeApps()">Home</button>
+
+    </div>
+
+
+
+
+    <!-- Browser -->
+
+    <div class="appWindow" id="browser">
+
+        <h2>Mini Browser</h2>
+
+        <input placeholder="Search here">
+
+        <p>Internet Simulator</p>
+
+        <button onclick="closeApps()">Home</button>
+
+    </div>
+
+
+
+
+    <!-- Settings -->
+
+    <div class="appWindow" id="settings">
+
+        <h2>Settings</h2>
+
+        <button onclick="changeWallpaper()">
+        Change Wallpaper
+        </button>
+
+        <button onclick="closeApps()">Home</button>
+
+    </div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
